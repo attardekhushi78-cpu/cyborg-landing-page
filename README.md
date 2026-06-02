@@ -10,8 +10,8 @@ An immersive, futuristic, and highly responsive cyborg-themed landing page desig
 
 ## 🎥 Task Submission Links
 
-* **Live Submission Recording (Google Drive):** [PASTE YOUR GOOGLE DRIVE VIDEO LINK HERE]
-* **Hosted Live Preview (Optional):** [PASTE YOUR GITHUB PAGES LINK HERE IF ENBLED]
+* **Live Submission Recording (Google Drive):** https://drive.google.com/file/d/1xg6SSCkwtF4xAZY2GUtSdC7nlbFkVnTk/view?usp=sharing
+
 
 ---
 
