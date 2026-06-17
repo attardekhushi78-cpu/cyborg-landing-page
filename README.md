@@ -2,7 +2,7 @@
 IIT Bombay TechFest Campus Ambassador Program - Web Development Task 1.
 # 🌐 CYBERNETIX - Cyborg-Themed Landing Page
 
-### 🚀 IIT Bombay TechFest Campus Ambassador Program | Web Development Task 1
+### 🚀 IIT Bombay TechFest Campus Ambassador Program | Web Development Task 01
 
 An immersive, futuristic, and highly responsive cyborg-themed landing page designed to showcase advanced front-end interactions, clean semantic structure, and neon cyberpunk aesthetics.
 
